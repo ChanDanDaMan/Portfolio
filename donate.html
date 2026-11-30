@@ -1,154 +1,132 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Donate | Panda Me Crazy!</title>
-  <link rel="stylesheet" href="styles.css">
+
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chandler's Portfolio</title>
+	<link href="style.css" rel="stylesheet" />
+	
 </head>
+
 <body>
 
-  <!-- Header -->
-  <header>
-    <img src="img/panda-me-crazy-logo.png" class="picture header-picture" alt="Panda Me Crazy Logo"/>
-    <h1>Panda Me Crazy!</h1>
-  </header>
+    <header>
+        <h1>Chandler's Portfolio</h1>
+		<p>Support & Contributions</p>
+    </header>
 
-  <!-- Navigation -->
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="about.html">About Us</a>
-    <a href="communities.html">Communities</a>
-    <a href="resources.html">Resources</a>
-    <a href="contact.html">Contact Us</a>
-    <a href="donate.html">Support A Panda</a>
-  </nav>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="interests.html">Interests</a></li>
+            <li><a href="donate.html">Donate</a></li>
+        </ul>
+    </nav>
 
-  <!-- Main Content -->
-  <main>
+    <main>
+		<div class="container">
+        <section class="card">
+            <h2>Make a Donation</h2>
+            <p>Thank you for supporting my ongoing technology projects and robotics coaching initiatives. Please fill out the secure form below.</p>
+            
+            <form action="#" method="POST" style="margin-top: 1.5rem;">
+                
+                <!-- Title / Gender -->
+                <div class="form-group">
+                    <label>Title / Gender</label>
+                    <div class="radio-group">
+                        <label class="radio-label"><input type="radio" name="title" value="Mr." required> Mr.</label>
+                        <label class="radio-label"><input type="radio" name="title" value="Ms."> Ms.</label>
+                        <label class="radio-label"><input type="radio" name="title" value="Mx."> Mx.</label>
+                        <label class="radio-label"><input type="radio" name="title" value="Other"> Other</label>
+                    </div>
+                </div>
 
-    <section class="welcome">
-      <h2>Support Panda Me Crazy!</h2>
-      <p>Your donation helps fund global panda club meetups, educational reading kits, and wildlife conservation outreach.</p>
-    </section>
+                <!-- First Name & Last Name -->
+                <div class="row">
+                    <div class="form-group">
+                        <label for="firstName">First Name</label>
+                        <input type="text" id="firstName" name="firstName" class="form-control" placeholder="Enter first name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name</label>
+                        <input type="text" id="lastName" name="lastName" class="form-control" placeholder="Enter last name" required>
+                    </div>
+                </div>
 
-    <div class="columns">
+                <!-- Email Address -->
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" class="form-control" placeholder="name@example.com" required>
+                </div>
 
-      <section class="featured">
-        <h2 class="heading">Make a Donation</h2>
+                <!-- Date -->
+                <div class="form-group">
+                    <label for="donationDate">Date</label>
+                    <input type="date" id="donationDate" name="donationDate" class="form-control" required>
+                </div>
 
-        <form class="contact-form donate-form" action="#" method="post">
-          <div class="form-row">
-            <label for="donor-name">Full Name</label>
-            <input type="text" id="donor-name" name="donor-name" placeholder="Bamboo Supporter" required>
-          </div>
+                <!-- Phone Type & Phone Number -->
+                <div class="row">
+                    <div class="form-group">
+                        <label for="phoneType">Phone Type</label>
+                        <select id="phoneType" name="phoneType" class="form-control" required>
+                            <option value="" disabled selected>Select phone type</option>
+                            <option value="Mobile">Mobile</option>
+                            <option value="Home">Home</option>
+                            <option value="Work">Work</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="phoneNumber">Phone Number</label>
+                        <input type="tel" id="phoneNumber" name="phoneNumber" class="form-control" placeholder="(555) 555-5555" required>
+                    </div>
+                </div>
 
-          <div class="form-row">
-            <label for="donor-email">Email Address</label>
-            <input type="email" id="donor-email" name="donor-email" placeholder="supporter@pandamecrazy.org" required>
-          </div>
+                <!-- Price -->
+                <div class="form-group">
+                    <label for="price">Donation Price ($ USD)</label>
+                    <input type="number" id="price" name="price" class="form-control" min="1" step="0.01" placeholder="25.00" required>
+                </div>
 
-          <div class="form-row">
-            <label for="fund">Where Should Your Gift Go?</label>
-            <select id="fund" name="fund">
-              <option value="conservation">Panda Conservation &amp; Habitat Fund</option>
-              <option value="libraries">Library Club Meetups (USA, Kenya &amp; Australia)</option>
-              <option value="general">General Panda Me Crazy! Support</option>
-            </select>
-          </div>
+                <!-- Credit Card # & Security Code -->
+                <div class="row">
+                    <div class="form-group">
+                        <label for="ccNumber">Credit Card #</label>
+                        <input type="text" id="ccNumber" name="ccNumber" class="form-control" placeholder="1234 5678 9012 3456" maxlength="19" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="secCode">Security Code (CVV)</label>
+                        <input type="password" id="secCode" name="secCode" class="form-control" placeholder="123" maxlength="4" required>
+                    </div>
+                </div>
 
-          <div class="form-row">
-            <label>Donation Amount</label>
-            <div class="amount-options">
-              <label class="amount-option">
-                <input type="radio" name="amount" value="10" required>
-                $10
-              </label>
-              <label class="amount-option">
-                <input type="radio" name="amount" value="25">
-                $25
-              </label>
-              <label class="amount-option">
-                <input type="radio" name="amount" value="50">
-                $50
-              </label>
-              <label class="amount-option">
-                <input type="radio" name="amount" value="100">
-                $100
-              </label>
-            </div>
-          </div>
+                <!-- Agree to Terms -->
+                <div class="form-group">
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="agreeTerms" name="agreeTerms" required> 
+                            I agree to the Terms and Conditions and authorize this transaction.
+                        </label>
+                    </div>
+                </div>
 
-          <div class="form-row">
-            <label for="custom-amount">Or Custom Amount ($ USD)</label>
-            <input type="number" id="custom-amount" name="custom-amount" min="1" step="1" placeholder="35">
-          </div>
+                <!-- Submit Button -->
+                <button type="submit" class="btn-submit">Complete Donation</button>
 
-          <div class="form-row">
-            <label class="amount-option">
-              <input type="checkbox" name="monthly" value="yes">
-              Make this a monthly recurring gift
-            </label>
-          </div>
-
-          <button type="submit" class="button">Complete Donation</button>
-        </form>
-
-        <section class="tiers-section">
-          <h2 class="heading">Supporter Impact Tiers</h2>
-          <div class="cards">
-            <div class="card">
-              <h3>Bamboo Sprout ($10)</h3>
-              <p>Provides printed panda guides and activity sheets for local library club members.</p>
-            </div>
-
-            <div class="card">
-              <h3>Forest Friend ($25)</h3>
-              <p>Supports community reading tables and meetup supplies across participating libraries.</p>
-            </div>
-
-            <div class="card">
-              <h3>Panda Champion ($100)</h3>
-              <p>Helps expand outreach programs and conservation resource directories worldwide.</p>
-            </div>
-          </div>
+            </form>
         </section>
-      </section>
+    </div>
 
-      <aside class="news">
-        <h2 class="heading">Thank You!</h2>
-        <img src="img/Pandaheart.png" class="picture header-picture" alt="Baby panda" />
-        <p>Every gift brings panda fans closer together and supports wildlife awareness.</p>
-        <p><a href="resources.html">Explore Conservation Resources</a></p>
-      </aside>
+    </main>
 
-    </div>
-  </main>
-
-  <!-- Footer -->
-  <footer>
-    <div>
-      <h3>Menu</h3>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="resources.html">Resources</a></li>
-        <li><a href="communities.html">Communities</a></li>
-        <li><a href="donate.html">Donate</a></li>
-      </ul>
-    </div>
-    <div>
-      <h3>Links</h3>
-      <ul>
-        <li><a href="contact.html">Contact Us</a></li>
-		<li><a href="donate.html">Support A Panda</a></li>
-      </ul>
-    </div>
-    <div>
-      <h3>Social</h3>
-      <p>Facebook | X | Instagram | LinkedIn</p>
-    </div>
-  </footer>
+    <footer>
+        <p>&copy; 2026 Chandler's Portfolio</p>
+    </footer>
 
 </body>
+
 </html>
