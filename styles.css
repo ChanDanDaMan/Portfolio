@@ -152,3 +152,86 @@ footer ul {
   list-style: none;
   padding: 0;
 }
+
+.community-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    text-align: left;
+}
+
+.community-intro {
+    flex: 2;
+}
+
+.community-image-spot {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.community-picture {
+    width: 180px;
+    height: 140px;
+    object-fit: cover;
+    padding: 6px;
+}
+
+/* Club Cards & Pickable Days/Times */
+.club-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.session-options {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 12px 0 18px;
+}
+
+.session-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #FFF2F0;
+    border: 1px solid #EAC3BE;
+    padding: 8px 10px;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+    .session-option:hover {
+        border-color: #008A97;
+    }
+
+.club-card .button {
+    margin-top: auto;
+    text-align: center;
+}
+
+.tiers-section {
+    margin-top: 25px;
+}
+
+.amount-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.amount-option {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #FFF2F0;
+    border: 2px solid #EAC3BE;
+    padding: 8px 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+    .amount-option:hover {
+        border-color: #008A97;
+    }

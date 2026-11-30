@@ -1,69 +1,107 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head> 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chandler's Portfolio</title>
-	<link href="style.css" rel="stylesheet" />
-	
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panda Me Crazy!</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
 
-    <header>
-        <h1>Chandler's Portfolio</h1>
-    </header>
+  
+  <header>
+    <img src="img/panda-me-crazy-logo.png" class="picture header-picture" alt="Panda Me Crazy! Logo" />
+    <h1>Panda Me Crazy!</h1>
+  </header>
 
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="resume.html">Resume</a></li>
-            <li><a href="interests.html">Interests</a></li>
-            <li><a href="donate.html">Donate</a></li>
-        </ul>
-    </nav>
+  
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="communities.html">Communities</a>
+    <a href="resources.html">Resources</a>
+    <a href="contact.html">Contact Us</a>
+	<a href="donate.html">Give Panda Money</a>
 
-    <main>
-		<img src="img/profile.png" alt="networking img" class="middle" />
-        <section id="about">
-            <h2>Who Am I?</h2>
+  </nav>
 
-            
-			<p>
-                      My name is Chandler, and I am currently studying Information
-                Technology. I am interested in computer networking,
-                and system administration. I enjoy learning how technology works and solving technical
-                problems while building networks and analizing how data travels.
-            </p>
-        </section>
+  <main>
 
-        <div class="flex-container">
+    
+    <section class="welcome">
+      <h2>Welcome to Panda Me Crazy!</h2>
+      <p>Everything about pandas and where to find them. Panda Me Crazy! is an organization dedicated to celebrating the wonder of pandas and connecting the millions of panda lovers across the globe.</p>
+      <a class="button" href="about.html">View Details</a>
+    </section>
 
-            <article class="column">
-                <h2>My Aspirations</h2>
+    <div class="columns">
 
-                <p>
-                    My goal is to build a successful career in Information Technology. I hope to specialize in networking while earning Cisco and other networking certifications and gaining hands-on experience working as a full-time Network Engineer.
-                </p>
-            </article>
+      
+      <section class="featured">
+        <h2 class="heading">Explore Panda Zoos!!!</h2>
+        <div class="cards">
 
-            <article class="column">
-                <h2>What I'm Working On Right Now</h2>
+          <div class="card">
+			<img src="img/atlanta-zoo.jpg" class="picture header-picture" alt="Giant pandas at Zoo Atlanta" />
+			<h3>Zoo Atlanta</h3>
+			<p>800 Cherokee Ave SE, Atlanta, GA 30315</p>
+			<p>Welcome Ping Ping and Fu Shuang to the ATL!!!</p>
+			<a class="button" href="https://zooatlanta.org/animal/giant-panda/" target="_blank" rel="noopener">Visit Zoo Atlanta</a>
+		  </div>
 
-                <p>
-                    I am currently working as a full-time Network Engineer and am studying for both my bachelors in Information Technology and my CCNA by building networking labs. These projects help me learn to understand how a network works and how to troubleshoot one.
-                </p>
-            </article>
+		  <div class="card">
+			<img src="img/london-zoo.jpeg" class="picture header-picture" alt="Panda at London Zoo" />
+			<h3>London Zoo</h3>
+			<p>Outer Cir, London NW1 4RY</p>
+			<p>Come meet Chi-Chi!</p>
+			<a class="button" href="https://www.zsl.org/zsl-london-zoo" target="_blank" rel="noopener">Visit London Zoo</a>
+		  </div>
 
-        </div>
+		  <div class="card">
+			<img src="img/taiwan-zoo.jpeg" class="picture header-picture" alt="Panda at Taipei Zoo" />
+			<h3>Taipei Zoo</h3>
+			<p>Xinguang Road Section 2, Taipei, Taiwan</p>
+			<p>Panda Panda Panda!!!</p>
+			<a class="button" href="https://english.zoo.gov.taipei/" target="_blank" rel="noopener">Visit Taipei Zoo</a>
+		  </div>
+        
+		</div>
+      </section>
 
-    </main>
+      
+      <aside class="news">
+        <h2 class="heading">Recent News</h2>
+        <img src="img/atlanta-pandas.jpeg" class="picture header-picture" alt="Panda thing"/>
+        <p><a href="https://zooatlanta.org/animal/giant-panda/"> Welcome Ping Ping and Fu Shuang! </a> </p>
+         <img src="img/baby-panda.jpg" class="picture header-picture" alt="Panda thing 2"/>
+        <p><a href="https://www.britannica.com/animal/giant-panda"> Giant Panda Overview! </a></p>
+      </aside>
 
-    <footer>
-        <p>&copy; 2026 Chandler's Portfolio</p>
-    </footer>
+    </div>
+  </main>
+
+  <footer>
+    <div>
+      <h3>Menu</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="communities.html">Communities</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Links</h3>
+      <ul>
+        <li><a href="contact.html">Contact Us</a></li>
+		<li><a href="donate.html">Give Panda Money</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Social</h3>
+      <p>Facebook | X | Instagram | LinkedIn</p>
+    </div>
+  </footer>
 
 </body>
-
 </html>
